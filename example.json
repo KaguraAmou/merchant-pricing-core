@@ -1,0 +1,7 @@
+{
+  "rule": { "mode": "formula", "multiplier": 1.25, "addCents": 200, "singleExtraCents": 100 },
+  "items": [
+    { "sku": "DEMO-A", "costCents": 999 },
+    { "sku": "DEMO-B", "costCents": 1002 }
+  ]
+}

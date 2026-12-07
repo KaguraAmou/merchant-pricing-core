@@ -1,0 +1,11 @@
+{
+  "name": "merchant-pricing-core",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Offline formula and fixed pricing for product variants",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./pricing.js",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test", "price": "node cli.js" }
+}
